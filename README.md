@@ -51,7 +51,7 @@
   <tr>
     <td width="65%" valign="middle">
 
-### Hey! I'm [YOUR_NAME] 👨‍💻
+### Hey! I'm [SARANNATH] 👨‍💻
 
 - 🎓 [BTech INFORMATION TECHNOLOGY Graduate]
 - 💼 Interested in [DATA ANALYTICS & IT]
