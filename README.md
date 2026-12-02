@@ -32,12 +32,12 @@
 <!-- ==================== PROFILE BADGES ==================== -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=PROFILE%20VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <a href="https://github.com/[YOUR_USERNAME]?tab=followers">
-    <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=EF93C4" alt="GitHub Followers"/>
+  <img src="https://komarev.com/ghpvc/?username=[Saran-nath]&label=PROFILE%20VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://github.com/Saran-nath/[Saran-nath]?tab=followers">
+    <img src="https://img.shields.io/github/followers/[Saran-nath]?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=EF93C4" alt="GitHub Followers"/>
   </a>
-  <a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
-    <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Total%20Stars&style=for-the-badge&color=FF69B4&labelColor=EF93C4" alt="GitHub Stars"/>
+  <a href="https://github.com/Saran-nath/[Saran-nath]?tab=repositories">
+    <img src="https://img.shields.io/github/stars/[Saran-nath]?label=Total%20Stars&style=for-the-badge&color=FF69B4&labelColor=EF93C4" alt="GitHub Stars"/>
   </a>
 </p>
 
