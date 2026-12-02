@@ -233,7 +233,7 @@ jobs:
   <a href="https://x.com/[YOUR_X_USERNAME]">
     <img src="https://img.shields.io/badge/X-Follow-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
-  <a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
+  <a href="https://www.instagram.com/itz__saranx?avpt=MXJxczJ5ZGRoeHl1bg==[itz__saranx]/">
     <img src="https://img.shields.io/badge/Instagram-Follow-F8BBD0?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram"/>
   </a>
   <a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
@@ -242,7 +242,7 @@ jobs:
   <a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
     <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
-  <a href="mailto:[YOUR_EMAIL]">
+  <a href="mailto:[saran.official24m@gmail.com]">
     <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
   </a>
 </p>
