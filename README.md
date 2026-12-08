@@ -25,29 +25,13 @@
   <img src="https://komarev.com/ghpvc/?username=Saran-nath&label=Profile%20Views&color=ff69b4&style=for-the-badge" alt="Profile Views" />
 </p>
 
-
-  <a href="https://github.com/Saran-nath/[SARANNATH M]?tab=repositories">
-    <img src="https://img.shields.io/github/stars/[SARANNATH M]?label=Stars&style=for-the-badge&color=FF69B4&labelColor=24292e" alt="Stars"/>
-  </a>
+<p align="left">
+  <img src="https://img.shields.io/badge/Location-Bangalore%2C%20India-ff69b4?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
 <br/>
 
 <!-- ==================== ABOUT ME ==================== -->
-
-<h2 align="center">🚀 My Journey</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Analytics-FF69B4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-</p>
-
-<p align="center">
-  ✨ Learn | Build | Analyze | Grow ✨
-</p>
-
 
 <h2 align="center">💫 About Me</h2>
 
@@ -352,6 +336,18 @@ jobs:
 <br/>
 
 <!-- ==================== FOOTER ==================== -->
+<h2 align="center">🚀 My Journey</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Analytics-FF69B4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+</p>
+
+<p align="center">
+    Learn | Build | Analyze | Grow 
+</p>
 
 <h3 align="center">
   ✨ Thanks for visiting my profile! ✨
