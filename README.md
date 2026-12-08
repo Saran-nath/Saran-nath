@@ -20,10 +20,12 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=[Saran-nath]&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile views"/>
-  <a href="https://github.com/Saran-nath/[Saran-nath]?tab=followers">
-    <img src="https://img.shields.io/github/followers/[SARANNATH M]?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=24292e" alt="Followers"/>
-  </a>
+  
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Saran-nath&label=Profile%20Views&color=ff69b4&style=for-the-badge" alt="Profile Views" />
+</p>
+
+
   <a href="https://github.com/Saran-nath/[SARANNATH M]?tab=repositories">
     <img src="https://img.shields.io/github/stars/[SARANNATH M]?label=Stars&style=for-the-badge&color=FF69B4&labelColor=24292e" alt="Stars"/>
   </a>
@@ -33,7 +35,58 @@
 
 <!-- ==================== ABOUT ME ==================== -->
 
-<h2 align="center"> About Me</h2>
+<h2 align="center">🚀 My Journey</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Analytics-FF69B4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+</p>
+
+<p align="center">
+  ✨ Learn | Build | Analyze | Grow ✨
+</p>
+
+
+<h2 align="center">💫 About Me</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td>
+
+```yaml
+Name: Sarannath M
+Role: Aspiring Data Analyst
+Degree: BTech Information Technology
+
+Interests:
+  - Data Analytics
+  - Business Intelligence
+  - Data Visualization
+
+Tools:
+  - Python
+  - SQL
+  - Power BI
+  - Excel
+
+Currently:
+  - Learning new technologies
+  - Building real-world projects
+  - Exploring data-driven solutions
+
+Goal: Transform data into insights!
+```
+
+</td>
+</tr>
+</table>
+
+</div>
+
 
 <table align="center" border="0">
 <tr>
