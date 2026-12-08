@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=[SARANNATH M]&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile views"/>
-  <a href="https://github.com/Saran-nath/[SARANNATH M]?tab=followers">
+  <img src="https://komarev.com/ghpvc/?username=[Saran-nath]&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile views"/>
+  <a href="https://github.com/Saran-nath/[Saran-nath]?tab=followers">
     <img src="https://img.shields.io/github/followers/[SARANNATH M]?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=24292e" alt="Followers"/>
   </a>
   <a href="https://github.com/Saran-nath/[SARANNATH M]?tab=repositories">
