@@ -225,16 +225,7 @@ and technical skills to support data-driven business decisions.
 
 <br/>
 
-<!-- ==================== GITHUB STATS ==================== -->
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&show_icons=true&theme=radical&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=141321" height="180" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&layout=compact&theme=radical&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=141321" height="180" alt="Top languages"/>
-</p>
-
-<br/>
 
 <!-- ==================== STREAK ==================== -->
 
@@ -246,23 +237,7 @@ and technical skills to support data-driven business decisions.
 
 <br/>
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
 
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_GITHUB_USERNAME]&bg_color=141321&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" alt="Contribution graph"/>
-</p>
-
-<br/>
-
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
-
-<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/[Saran-nath]/[Saran-nath]/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
-</p>
 
 <!--
 Create .github/workflows/snake.yml in your profile repository.
@@ -305,13 +280,11 @@ jobs:
 <h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
+  <a href="https://www.linkedin.com/in/sarannath-m-493399255/[Sarannath M]/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://x.com/[YOUR_X_USERNAME]">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
-  <a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
+ 
+  <a href="https://www.instagram.com/itz__saranx?avpt=MXJxczJ5ZGRoeHl1bg==/[itz__saranx]/">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
