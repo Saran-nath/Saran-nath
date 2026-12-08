@@ -39,16 +39,14 @@
 <tr>
 <td width="65%" valign="middle">
 
+
 Hi! I'm **Sarannath M**, a B.Tech Information Technology graduate passionate about Data Analytics, programming, and transforming raw data into meaningful business insights.
 
-- 🎓 B.Tech Information Technology graduate
-- 📊 Aspiring Data Analyst
-- 🐍 Skilled in Python and SQL
-- 📈 Interested in Power BI and Data Visualization
-- 🗄️ Knowledge of MySQL and Data Warehousing
-- 🔍 Interested in Data Cleaning and Exploratory Data Analysis
-- 🚀 Building interactive dashboards and analytical projects
-- 🌱 Always learning new technologies and improving my skills
+B.Tech Information Technology graduate with a strong foundation in Data Analytics, SQL, Python,
+Advanced Excel, and Power BI. Skilled in data cleaning, data transformation, exploratory data analysis, and
+interactive dashboard development. Capable of analyzing datasets, identifying trends, and translating complex
+data into meaningful business insights. Seeking an entry-level Data Analyst opportunity to apply analytical
+and technical skills to support data-driven business decisions.
 
 **My Goal:** To leverage data analytics and technical skills to support data-driven business decisions.
 
@@ -263,7 +261,7 @@ Hi! I'm **Sarannath M**, a B.Tech Information Technology graduate passionate abo
 <h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/[YOUR_GITHUB_USERNAME]/[YOUR_GITHUB_USERNAME]/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
+  <img src="https://raw.githubusercontent.com/[Saran-nath]/[Saran-nath]/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
 </p>
 
 <!--
@@ -319,12 +317,7 @@ jobs:
 </p>
 
 <p align="center">
-  <a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-    <img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-  <a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
+ 
   <a href="mailto:saran.official24m@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
