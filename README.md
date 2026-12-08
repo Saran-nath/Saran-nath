@@ -33,14 +33,14 @@
 
 <!-- ==================== ABOUT ME ==================== -->
 
-<h2 align="center">💗 About Me</h2>
+<h2 align="center"> About Me</h2>
 
 <table align="center" border="0">
 <tr>
 <td width="65%" valign="middle">
 
 
-Hi! I'm **Sarannath M**, a B.Tech Information Technology graduate passionate about Data Analytics, programming, and transforming raw data into meaningful business insights.
+Hi! I'm **Sarannath M**,
 
 B.Tech Information Technology graduate with a strong foundation in Data Analytics, SQL, Python,
 Advanced Excel, and Power BI. Skilled in data cleaning, data transformation, exploratory data analysis, and
@@ -53,11 +53,11 @@ and technical skills to support data-driven business decisions.
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="150" alt="Python"/>
+<img src="https://github.com/Saran-nath.png" width="150" alt="Python"/>
 
 <br/>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="100" alt="MySQL"/>
+
 
 </td>
 </tr>
