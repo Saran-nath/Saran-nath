@@ -156,7 +156,7 @@ and technical skills to support data-driven business decisions.
 - Developed an interactive Power BI dashboard to visualize business insights.
 
 <p align="center">
-  <a href="https://github.com/[YOUR_GITHUB_USERNAME]/[SHOPPING_PROJECT_REPOSITORY]">
+  <a href="https://github.com/[Saran-nath]/[Customer-Behavior-Analysis]">
     <img src="https://img.shields.io/badge/View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Shopping project"/>
   </a>
 </p>
