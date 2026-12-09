@@ -10,7 +10,7 @@
 <h1 align="center">Hey there, I'm Sarannath M 👋</h1>
 
 <h3 align="center">
-   Aspiring Data Analyst | Python Developer | Data Enthusiast
+   Aspiring Data Analyst | Data Visualization | Data Enthusiast
 </h3>
 
 <p align="center">
