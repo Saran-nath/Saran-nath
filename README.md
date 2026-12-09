@@ -3,7 +3,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: purple)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=z220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="Banner"/>
 </picture>
 
@@ -155,26 +155,13 @@ and technical skills to support data-driven business decisions.
 - Used SQL queries to analyze customer spending, product performance, and loyalty.
 - Developed an interactive Power BI dashboard to visualize business insights.
 
+<p align="center">
+  <a href="https://github.com/[YOUR_GITHUB_USERNAME]/[HR_PROJECT_REPOSITORY]">
+    <img src="https://img.shields.io/badge/View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="HR project"/>
+  </a>
+</p>
 
-<h2 align="center">📊 Featured Projects</h2>
-
-<table align="center">
-<tr>
-<td width="50%">
-<h3 align="center">Customer Behaviour Analysis</h3>
-<div align="center">
-<a href="https://github.com/Saran-nath/Customer-Behavior-Analysis">
-<img src="YOUR_CUSTOMER_DASHBOARD_IMAGE_URL" width="100%" alt="Customer Behaviour Dashboard"/>
-</a>
-<br><br>
-<img src="https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=flat-square&logo=powerbi"/>
-<p>Analyzing customer purchasing patterns, preferences, and behaviour through interactive visualizations.</p>
-<a href="https://github.com/Saran-nath/Customer-Behavior-Analysis">View Project →</a>
-</div>
-</td>
-
-
-<hr/>
+<br/>
 
 <h3 align="center">👨‍💼 HR Analytics Dashboard – Employee Attrition Analysis</h3>
 
