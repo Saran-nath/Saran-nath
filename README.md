@@ -155,6 +155,25 @@ and technical skills to support data-driven business decisions.
 - Used SQL queries to analyze customer spending, product performance, and loyalty.
 - Developed an interactive Power BI dashboard to visualize business insights.
 
+
+<h2 align="center">📊 Featured Projects</h2>
+
+<table align="center">
+<tr>
+<td width="50%">
+<h3 align="center">Customer Behaviour Analysis</h3>
+<div align="center">
+<a href="YOUR_CUSTOMER_PROJECT_LINK">
+<img src="YOUR_CUSTOMER_DASHBOARD_IMAGE_URL" width="100%" alt="Customer Behaviour Dashboard"/>
+</a>
+<br><br>
+<img src="https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=flat-square&logo=powerbi"/>
+<p>Analyzing customer purchasing patterns, preferences, and behaviour through interactive visualizations.</p>
+<a href="YOUR_CUSTOMER_PROJECT_LINK">View Project →</a>
+</div>
+</td>
+
+
 <p align="center">
   <a href="https://github.com/[Saran-nath]/[Customer-Behavior-Analysis]">
     <img src="https://img.shields.io/badge/View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Shopping project"/>
