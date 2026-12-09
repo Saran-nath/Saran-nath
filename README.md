@@ -163,13 +163,13 @@ and technical skills to support data-driven business decisions.
 <td width="50%">
 <h3 align="center">Customer Behaviour Analysis</h3>
 <div align="center">
-<a href="YOUR_CUSTOMER_PROJECT_LINK">
+<a href="https://github.com/Saran-nath/Customer-Behavior-Analysis">
 <img src="YOUR_CUSTOMER_DASHBOARD_IMAGE_URL" width="100%" alt="Customer Behaviour Dashboard"/>
 </a>
 <br><br>
 <img src="https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=flat-square&logo=powerbi"/>
 <p>Analyzing customer purchasing patterns, preferences, and behaviour through interactive visualizations.</p>
-<a href="YOUR_CUSTOMER_PROJECT_LINK">View Project →</a>
+<a href="https://github.com/Saran-nath/Customer-Behavior-Analysis">View Project →</a>
 </div>
 </td>
 
