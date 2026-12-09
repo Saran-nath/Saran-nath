@@ -174,12 +174,6 @@ and technical skills to support data-driven business decisions.
 </td>
 
 
-<p align="center">
-  <a href="https://github.com/[Saran-nath]/[Customer-Behavior-Analysis]">
-    <img src="https://img.shields.io/badge/View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Shopping project"/>
-  </a>
-</p>
-
 <hr/>
 
 <h3 align="center">👨‍💼 HR Analytics Dashboard – Employee Attrition Analysis</h3>
