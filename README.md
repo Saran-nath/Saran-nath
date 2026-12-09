@@ -269,7 +269,7 @@ and technical skills to support data-driven business decisions.
 <h2 align="center">🔥 GitHub Contribution Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=[YOUR_GITHUB_USERNAME]&theme=radical&hide_border=true&background=141321&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=[Saran-nath]&theme=radical&hide_border=true&background=141321&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" alt="GitHub streak"/>
 </p>
 
 <br/>
