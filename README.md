@@ -269,55 +269,36 @@ jobs:
 
 <br/>
 
-<!-- ==================== CONNECT ==================== -->
-
-<h2 align="center">🌐 Connect With Me</h2>
+## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sarannath-m-493399255/[Sarannath M]/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/sarannath-m-493399255/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0969DA?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
   </a>
- 
-  <a href="https://www.instagram.com/itz__saranx?avpt=MXJxczJ5ZGRoeHl1bg==/[itz__saranx]/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  <a href="https://www.instagram.com/itz__saranx/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-0969DA?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram">
   </a>
-</p>
-
-<p align="center">
- 
   <a href="mailto:saran.official24m@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-0969DA?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email">
   </a>
 </p>
 
-<br/>
+<p align="center">
+  📍 Bangalore, India 🇮🇳
+</p>
 
-<!-- ==================== FOOTER ==================== -->
-<h2 align="center">🚀 My Journey</h2>
+---
+
+<h3 align="center">"Turning Data Into Insights, One Project at a Time."</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Analytics-FF69B4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <strong>Learn · Build · Analyze · Grow</strong>
 </p>
 
 <p align="center">
-    Learn | Build | Analyze | Grow 
-</p>
-
-<h3 align="center">
-  ✨ Thanks for visiting my profile! ✨
-</h3>
-
-<p align="center">
-  <i>"Turning Data Into Insights, One Project at a Time."</i>
+  Thanks for visiting my profile! ⭐
 </p>
 
 <p align="center">
-  💗 Keep Learning • Keep Building • Keep Growing 💗
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=120&section=footer&animation=fadeIn" width="100%" alt="Waving footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,50:218BFF,100:58A6FF&height=110&section=footer" width="100%" alt="Blue footer banner">
 </p>
