@@ -124,12 +124,10 @@
 
 <!-- Replace the URL below with your HR Analytics project repository URL. -->
 <p>
-  <a href="https://github.com/Saran-nath/REPLACE-WITH-HR-PROJECT-REPO">
+  <a href="https://github.com/Saran-nath/HR-Analytics-Dashboard">
     <img src="https://img.shields.io/badge/VIEW%20HR%20PROJECT-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="View HR Analytics project">
   </a>
 </p>
-
-> **Project note:** Replace the two repository links above with your actual project repository URLs after you create and upload the projects.
 
 ---
 
