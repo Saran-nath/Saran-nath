@@ -9,100 +9,55 @@
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,50:218BFF,100:58A6FF&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" alt="Blue profile banner">
   </picture>
 </p>
+
 <h1 align="center">Hey there, I'm Sarannath M 👋</h1>
 
-<h3 align="center">
-   Aspiring Data Analyst | Data Visualization | Data Enthusiast
-</h3>
+<h3 align="center">Aspiring Data Analyst | Data Visualization | Business Intelligence</h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Turning+Raw+Data+Into+Insights;Python+%7C+SQL+%7C+Power+BI;Learning+%7C+Building+%7C+Growing+%F0%9F%92%97" alt="Typing SVG"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Aspiring+Data+Analyst;Turning+Raw+Data+Into+Insights;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Learning+%7C+Building+%7C+Growing" alt="Animated introduction">
 </p>
 
 <p align="center">
-  
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Saran-nath&label=Profile%20Views&color=ff69b4&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Saran-nath&label=PROFILE%20VIEWS&color=0969DA&style=for-the-badge" alt="Profile views">
+  <img src="https://img.shields.io/badge/Location-Bangalore%2C%20India-0969DA?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Bangalore, India">
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Location-Bangalore%2C%20India-ff69b4?style=for-the-badge&logo=googlemaps&logoColor=white" />
-</p>
+---
 
-<br/>
-
-<!-- ==================== ABOUT ME ==================== -->
-
-<h2 align="center">💫 About Me</h2>
-
-<div align="center">
+## 👨‍💻 About Me
 
 <table>
-<tr>
-<td>
-
-```yaml
-Name: Sarannath M
-Role: Aspiring Data Analyst
-Degree: BTech Information Technology
-
-Interests:
-  - Data Analytics
-  - Business Intelligence
-  - Data Visualization
-
-Tools:
-  - Python
-  - SQL
-  - Power BI
-  - Excel
-
-Currently:
-  - Learning new technologies
-  - Building real-world projects
-  - Exploring data-driven solutions
-
-Goal: Transform data into insights!
-```
-
-</td>
-</tr>
+  <tr>
+    <td valign="middle">
+      <p>
+        Hi! I'm <strong>Sarannath M</strong>, a B.Tech Information Technology graduate
+        with an interest in data analytics and business intelligence.
+      </p>
+      <p>
+        I work with Python, SQL, Advanced Excel, and Power BI to clean and explore
+        datasets, identify trends, and turn data into meaningful business insights.
+      </p>
+      <p>
+        I'm currently strengthening my analytical skills through hands-on projects
+        and continuous learning.
+      </p>
+      <p><strong>My goal:</strong> To contribute to data-driven decision-making through clear analysis and useful visualizations.</p>
+    </td>
+    <td width="190" align="center" valign="middle">
+      <img src="https://github.com/Saran-nath.png" width="145" alt="Sarannath M GitHub avatar">
+    </td>
+  </tr>
 </table>
 
-</div>
+## 🎯 What I'm Focusing On
 
+- 📊 Building interactive dashboards with Power BI.
+- 🐍 Using Python for data cleaning and exploratory data analysis.
+- 🗄️ Practicing SQL for querying and analyzing datasets.
+- 📈 Exploring trends and patterns in real-world data.
+- 💡 Improving my problem-solving and business analysis skills.
 
-<table align="center" border="0">
-<tr>
-<td width="65%" valign="middle">
-
-
-Hi! I'm **Sarannath M**,
-
-B.Tech Information Technology graduate with a strong foundation in Data Analytics, SQL, Python,
-Advanced Excel, and Power BI. Skilled in data cleaning, data transformation, exploratory data analysis, and
-interactive dashboard development. Capable of analyzing datasets, identifying trends, and translating complex
-data into meaningful business insights. Seeking an entry-level Data Analyst opportunity to apply analytical
-and technical skills to support data-driven business decisions.
-
-**My Goal:** To leverage data analytics and technical skills to support data-driven business decisions.
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-<img src="https://github.com/Saran-nath.png" width="150" alt="Python"/>
-
-<br/>
-
-
-
-</td>
-</tr>
-</table>
-
-<br/>
 
 <!-- ==================== TECH STACK ==================== -->
 
