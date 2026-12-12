@@ -1,12 +1,14 @@
+<!-- ===================================================== -->
+<!--                 SARANNATH M | PROFILE                 -->
+<!-- ===================================================== -->
 
-<!-- ==================== HERO BANNER ==================== -->
-
-<picture>
-  <source media="(prefers-color-scheme: purple)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=z220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="Banner"/>
-</picture>
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: blue)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0969DA,100:58A6FF&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,50:218BFF,100:58A6FF&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,50:218BFF,100:58A6FF&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" alt="Blue profile banner">
+  </picture>
+</p>
 <h1 align="center">Hey there, I'm Sarannath M 👋</h1>
 
 <h3 align="center">
