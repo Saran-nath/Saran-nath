@@ -107,7 +107,7 @@
 
 <!-- Replace the URL below with your Customer Behaviour project repository URL. -->
 <p>
-  <a href="https://github.com/Saran-nath/REPLACE-WITH-CUSTOMER-PROJECT-REPO">
+  <a href="https://github.com/Saran-nath/Customer-Behavior-Analysis">
     <img src="https://img.shields.io/badge/VIEW%20CUSTOMER%20PROJECT-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="View Customer Behaviour project">
   </a>
 </p>
