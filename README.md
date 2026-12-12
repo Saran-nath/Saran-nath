@@ -94,118 +94,73 @@
 
 <br/>
 
-<!-- ==================== PROJECTS ==================== -->
+## 🚀 Featured Projects
 
-<h2 align="center">🚀 Featured Projects</h2>
+### 🛍️ Customer Shopping Behaviour Analysis
 
-<h3 align="center">🛍️ Customer Shopping Behavior Analysis</h3>
+**Tools:** Python · SQL · Pandas · Power BI
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-</p>
-
-- Analyzed customer shopping data to identify purchasing patterns and customer segments.
+- Analyzed customer shopping data to explore purchasing patterns and customer segments.
 - Performed data cleaning and exploratory data analysis using Python.
-- Used SQL queries to analyze customer spending, product performance, and loyalty.
-- Developed an interactive Power BI dashboard to visualize business insights.
+- Used SQL queries to examine customer spending, product performance, and loyalty.
+- Created an interactive Power BI dashboard to present key business insights.
 
-<p align="center">
-  <a href="https://github.com/[YOUR_GITHUB_USERNAME]/[HR_PROJECT_REPOSITORY]">
-    <img src="https://img.shields.io/badge/View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="HR project"/>
+<!-- Replace the URL below with your Customer Behaviour project repository URL. -->
+<p>
+  <a href="https://github.com/Saran-nath/REPLACE-WITH-CUSTOMER-PROJECT-REPO">
+    <img src="https://img.shields.io/badge/VIEW%20CUSTOMER%20PROJECT-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="View Customer Behaviour project">
   </a>
 </p>
 
-<br/>
+### 👨‍💼 HR Analytics Dashboard — Employee Attrition Analysis
 
-<h3 align="center">👨‍💼 HR Analytics Dashboard – Employee Attrition Analysis</h3>
+**Tools:** Power BI · Power Query · DAX
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Power%20Query-742774?style=flat-square&logo=powerbi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DAX-FF69B4?style=flat-square"/>
-</p>
-
-- Developed an interactive HR Analytics Dashboard using Power BI.
-- Cleaned, transformed, and prepared employee datasets using Power Query.
+- Developed an interactive HR analytics dashboard using Power BI.
+- Cleaned, transformed, and prepared employee data using Power Query.
 - Analyzed employee attrition and department-wise distribution.
-- Examined salary trends and workforce demographics.
-- Created reports to monitor HR performance and workforce trends.
+- Explored salary trends and workforce demographics.
+- Created visual reports to monitor HR metrics and workforce trends.
 
-<p align="center">
-  <a href="https://github.com/[YOUR_GITHUB_USERNAME]/[HR_PROJECT_REPOSITORY]">
-    <img src="https://img.shields.io/badge/View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="HR project"/>
+<!-- Replace the URL below with your HR Analytics project repository URL. -->
+<p>
+  <a href="https://github.com/Saran-nath/REPLACE-WITH-HR-PROJECT-REPO">
+    <img src="https://img.shields.io/badge/VIEW%20HR%20PROJECT-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="View HR Analytics project">
   </a>
 </p>
 
-<br/>
+> **Project note:** Replace the two repository links above with your actual project repository URLs after you create and upload the projects.
 
-<!-- ==================== EDUCATION ==================== -->
+---
 
-<h2 align="center">🎓 Education</h2>
+## 🎓 Education
 
-<p align="center">
-  <b>Bachelor of Technology – Information Technology</b><br/>
-  The Kavery Engineering College, Salem, Tamil Nadu<br/>
-  December 2022 – April 2026<br/>
-  <b>CGPA: 8.16 / 10</b>
-</p>
+**Bachelor of Technology — Information Technology**  
+The Kavery Engineering College, Salem, Tamil Nadu  
+December 2022 – April 2026 · **CGPA: 8.27 / 10**
 
-<p align="center">
-  <b>Higher Secondary Certificate (HSC)</b><br/>
-  St Paul's Matric Hr Sec School, Vellichandai, Dharmapuri<br/>
-  June 2020 – April 2021<br/>
-  <b>Percentage: 72.3%</b>
-</p>
+## 📚 Professional Training
 
-<br/>
+**ACTE Technologies — Bangalore**
 
-<!-- ==================== TRAINING ==================== -->
+Data Analytics training covering:
+- Python
+- SQL
+- Advanced Excel
+- Power BI
 
-<h2 align="center">📚 Professional Training</h2>
+Practical learning in data cleaning, analysis, visualization, dashboard creation, and communicating business insights.
 
-<p align="center">
-  <b>ACTE Technologies – Bangalore</b>
-</p>
+## 🏆 Certifications
 
-<p align="center">
-  Completed Data Analytics training covering:
-</p>
+- Data Analytics — ACTE Technologies, Bengaluru
+- Python Web Development — ICT Academy by Infosys Foundation
+- SQL and Relational Databases — IBM
+- Microsoft Excel Expert — Microsoft Office Specialist
 
-<p align="center">
-  Python • SQL • Advanced Excel • Power BI
-</p>
 
-<p align="center">
-  Gained practical knowledge of data cleaning, data analysis,
-  visualization, dashboard creation, and generating business insights.
-</p>
 
-<br/>
 
-<!-- ==================== CERTIFICATIONS ==================== -->
-
-<h2 align="center">🏆 Certifications</h2>
-
-<p align="center">
-  🥇 Data Analytics – ACTE Technologies, Bengaluru
-</p>
-
-<p align="center">
-  🐍 Python Web Development – ICT Academy by Infosys Foundation
-</p>
-
-<p align="center">
-  🗄️ SQL and Relational Databases – IBM
-</p>
-
-<p align="center">
-  📊 Microsoft Excel Expert – Microsoft Office Specialist
-</p>
-
-<br/>
 
 <!-- ==================== LANGUAGES ==================== -->
 
