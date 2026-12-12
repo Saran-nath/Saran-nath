@@ -87,9 +87,6 @@ class Sarannath:
 <!-- ==================== TECH STACK ==================== -->
 ## 🛠️Tech stack
 
-
-<h2 align="center">⚡ Tech Stack & Tools</h2>
-
 <h3 align="center">💻 Programming & Database</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" height="50" alt="Python and MySQL"/>
