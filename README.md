@@ -87,34 +87,40 @@ class Sarannath:
 <!-- ==================== TECH STACK ==================== -->
 ## 🛠️Tech stack
 
-<h3 align="center">💻 Programming & Analytics</h3>
 
+<h2 align="center">⚡ Tech Stack & Tools</h2>
+
+<h3 align="center">💻 Programming & Database</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql&theme=light" alt="Python and MySQL"/>
-  <img src="https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" height="50" alt="Python and MySQL"/>
 </p>
 
-<h3 align="center">📊 Data Visualization</h3>
-
+<h3 align="center">📊 Data Analytics & Visualization</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="50" alt="Pandas"/>
+  &nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="50" alt="SQL Server"/>
 </p>
 
-<h3 align="center">📚 Data Analysis & Libraries</h3>
-
+<h3 align="center">📓 Development & Notebook</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/EDA-FF69B4?style=for-the-badge" alt="EDA"/>
-  <img src="https://img.shields.io/badge/Data%20Cleaning-EF93C4?style=for-the-badge" alt="Data Cleaning"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="50" alt="Jupyter Notebook"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50" alt="VS Code"/>
 </p>
 
-<h3 align="center">⚙️ Tools & Technologies</h3>
-
+<h3 align="center">🛠️ Version Control</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github&theme=dark" height="50" alt="Git and GitHub"/>
 </p>
+
+<h3 align="center">📗 Spreadsheet</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
+</p>
+
 
 ##
 
