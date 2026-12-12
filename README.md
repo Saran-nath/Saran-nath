@@ -10,7 +10,7 @@
   </picture>
 </p>
 
-<h1 align="center">Hey there, I'm Sarannath M 👋</h1>
+<h1 align="center"> SARANNATH M </h1>
 
 <h3 align="center">Aspiring Data Analyst | Data Visualization | Business Intelligence</h3>
 
@@ -26,6 +26,39 @@
 ---
 
 ## 👨‍💻 About Me
+
+
+
+--
+
+
+
+<table align="center">
+<tr>
+<td width="100%" bgcolor="#0D1117">
+
+```python
+class Sarannath:
+    def __init__(self):
+        self.name = "Sarannath M"
+        self.role = "Aspiring Data Analyst"
+        self.location = "Bangalore, India"
+        self.education = "B.Tech - Information Technology"
+
+    skills = [
+        "Python", "SQL", "Power BI",
+        "Advanced Excel", "Pandas", "Tableau"
+    ]
+
+    currently = "Turning raw data into meaningful insights"
+
+    def goal(self):
+        return "Learn | Analyze | Visualize | Grow"
+```
+
+</td>
+</tr>
+</table>
 
 <table>
   <tr>
@@ -44,9 +77,7 @@
       </p>
       <p><strong>My goal:</strong> To contribute to data-driven decision-making through clear analysis and useful visualizations.</p>
     </td>
-    <td width="190" align="center" valign="middle">
-      <img src="https://github.com/Saran-nath.png" width="145" alt="Sarannath M GitHub avatar">
-    </td>
+   
   </tr>
 </table>
 
