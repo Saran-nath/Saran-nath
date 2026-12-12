@@ -173,18 +173,34 @@ Practical learning in data cleaning, analysis, visualization, dashboard creation
 <br/>
 
 
+<!-- ============== GITHUB STATISTICS ============== -->
 
-<!-- ==================== STREAK ==================== -->
-
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=[Saran-nath]&theme=radical&hide_border=true&background=141321&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" alt="GitHub streak"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Saran-nath&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=C084FC&text_color=D1D5DB&hide_title=false"
+    height="130"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saran-nath&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=D1D5DB"
+    height="130"
+    alt="Top Languages"
+  />
 </p>
 
-<br/>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Saran-nath&hide_border=true&background=0D1117&ring=A78BFA&fire=C084FC&currStreakLabel=A78BFA&sideLabels=D1D5DB&dates=9CA3AF"
+    width="65%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
 
-
+<p align="center">
+  <i>Consistency is the key to growth! 🚀</i>
+</p>
 
 <!--
 Create .github/workflows/snake.yml in your profile repository.
