@@ -27,12 +27,6 @@
 
 ## 👨‍💻 About Me
 
-
-
---
-
-
-
 <table align="center">
 <tr>
 <td width="100%" bgcolor="#0D1117">
@@ -88,11 +82,10 @@ class Sarannath:
 - 🗄️ Practicing SQL for querying and analyzing datasets.
 - 📈 Exploring trends and patterns in real-world data.
 - 💡 Improving my problem-solving and business analysis skills.
-
+##
 
 <!-- ==================== TECH STACK ==================== -->
-
-<h2 align="center">🛠️ Technical Skills</h2>
+## 🛠️Tech stack
 
 <h3 align="center">💻 Programming & Analytics</h3>
 
@@ -123,7 +116,8 @@ class Sarannath:
   <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Tools"/>
 </p>
 
-<br/>
+##
+
 
 ## 🚀 Featured Projects
 
@@ -167,6 +161,7 @@ class Sarannath:
 **Bachelor of Technology — Information Technology**  
 The Kavery Engineering College, Salem, Tamil Nadu  
 December 2022 – April 2026 · **CGPA: 8.27 / 10**
+##
 
 ## 📚 Professional Training
 
@@ -179,6 +174,7 @@ Data Analytics training covering:
 - Power BI
 
 Practical learning in data cleaning, analysis, visualization, dashboard creation, and communicating business insights.
+##
 
 ## 🏆 Certifications
 
@@ -187,13 +183,11 @@ Practical learning in data cleaning, analysis, visualization, dashboard creation
 - SQL and Relational Databases — IBM
 - Microsoft Excel Expert — Microsoft Office Specialist
 
-
-
-
+##
 
 <!-- ==================== LANGUAGES ==================== -->
 
-<h2 align="center">🌍 Languages</h2>
+## 🌍 Languages
 
 <p align="center">
   <img src="https://img.shields.io/badge/English-Fluent-blue?style=for-the-badge" alt="English"/>
@@ -201,12 +195,10 @@ Practical learning in data cleaning, analysis, visualization, dashboard creation
   <img src="https://img.shields.io/badge/Kannada-Language-EF93C4?style=for-the-badge" alt="Kannada"/>
 </p>
 
-<br/>
-
+## 
 
 <!-- ============== GITHUB STATISTICS ============== -->
-
-<h2 align="center">📊 GitHub Analytics</h2>
+## 📊 GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Saran-nath&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=22D3EE&text_color=FFFFFF" height="110" alt="GitHub Statistics"/>
@@ -217,10 +209,7 @@ Practical learning in data cleaning, analysis, visualization, dashboard creation
   <img src="https://streak-stats.demolab.com?user=Saran-nath&theme=transparent&hide_border=true&background=0D1117&ring=38BDF8&fire=FACC15&currStreakLabel=FFFFFF&sideLabels=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CBD5E1" width="55%" alt="GitHub Contribution Streak"/>
 </p>
 
-<p align="center">
-  <i>Consistency is the key to growth! 🚀</i>
-</p>
-
+##
 <!--
 Create .github/workflows/snake.yml in your profile repository.
 
@@ -255,7 +244,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 -->
 
-<br/>
+##
 
 ## 🌐 Connect With Me
 
@@ -277,7 +266,7 @@ jobs:
 
 ---
 
-<h3 align="center">"Turning Data Into Insights, One Project at a Time."</h3>
+<h3 align="center">"Turning Data Into Insights, Consistency is the key to growth! 🚀"</h3>
 
 <p align="center">
   <strong>Learn · Build · Analyze · Grow</strong>
